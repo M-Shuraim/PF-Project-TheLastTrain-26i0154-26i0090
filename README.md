@@ -45,7 +45,3 @@ cmp run1.txt run2.txt
 ```
 
 No output from `cmp` means both runs were identical (on Windows use `fc run1.txt run2.txt`).
-
-## AI use
-
-This project was built from the course skeleton with help from an AI assistant (Claude).
