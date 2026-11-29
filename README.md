@@ -1,6 +1,7 @@
 # The Last Train
 
 CS-1002 Programming Fundamentals — Semester Project
+Muhammad Shuraim — 26i0154 — AI-B
 Muhammad Ali Imran Shah — 26i0090 — AI-B
 
 A text-based C++ game: rescue the passenger and the cat, repair Lift 2, open the cabinet with code 427,
