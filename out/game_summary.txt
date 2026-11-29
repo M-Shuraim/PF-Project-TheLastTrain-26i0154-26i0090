@@ -1,0 +1,76 @@
+===========================================
+ THE LAST TRAIN - FINAL SESSION REPORT
+===========================================
+RESULT: VICTORY
+FINAL_SCORE: 520 / 520
+REMAINING_ENERGY: 23
+REMAINING_TIME: 2
+
+OBJECTIVE CHECKLIST
+[X] Master Key Collected
+[X] Clue Digit 4 Found
+[X] Clue Digit 2 Found
+[X] Clue Digit 7 Found
+[X] Cabinet Unlocked
+[X] Train Key Acquired
+[X] Fuse Collected
+[X] Fuse Installed at Panel
+[X] Lift Pass Collected
+[X] Lift 2 Fully Active
+[X] Passenger Rescued
+[X] Cat Carrier Collected
+[X] Cat Secured
+[X] Train Prepared & Boarded
+OBJECTIVES_COMPLETED: 14 / 14
+
+SESSION AUDIT (state after every successful action)
+Actions: M=Move I=Inspect C=Collect U=Use K=Cabinet code
+TURN	ACTION	ENERGY	TIME	SCORE
+1	M	97	48	0
+2	C	96	47	0
+3	C	95	46	0
+4	M	92	44	0
+5	U	91	43	100
+6	M	89	42	100
+7	I	88	41	110
+8	M	86	40	110
+9	M	84	39	110
+10	C	83	38	110
+11	M	80	36	110
+12	C	80	50	110
+13	M	76	47	110
+14	M	74	46	110
+15	I	73	45	120
+16	M	71	44	120
+17	M	67	41	120
+18	M	65	40	120
+19	C	80	40	120
+20	M	76	37	120
+21	C	75	36	130
+22	M	72	34	130
+23	M	70	33	130
+24	M	68	32	130
+25	M	66	31	130
+26	C	65	30	130
+27	I	64	29	140
+28	M	61	27	140
+29	M	59	26	140
+30	C	58	25	160
+31	U	57	24	180
+32	M	55	23	180
+33	U	54	22	280
+34	M	51	20	280
+35	M	49	19	280
+36	M	47	18	280
+37	M	45	17	280
+38	M	41	14	280
+39	M	39	13	280
+40	M	35	10	280
+41	M	32	8	280
+42	M	30	7	280
+43	M	28	6	280
+44	K	27	5	310
+45	C	26	4	320
+46	M	24	3	320
+47	U	23	2	520
+TOTAL_ACTIONS: 47
